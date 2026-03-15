@@ -1,0 +1,211 @@
+﻿<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>हौसला ब्रिक्स</title>
+
+  <!-- Google Fonts: Playfair Display + Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <!-- ब्रिक्स hindi for copy or change -->
+        <!-- लोगो बदलने के लिए यहां नई इमेज फाइल का पाथ दें -->
+        <img src="logo-placeholder.png" alt="हौसला ब्रिक्स का लोगो">
+        <span>हौसला Bricks</span>
+      </div>
+      <nav aria-label="मुख्य नेविगेशन">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <!-- <li><a href="#cities">हमारे शहर</a></li> -->
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact </a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <div class="container">
+      <section class="hero">
+        <div>
+          <h1 class="headline">मजबूत निर्माण की पहली ईंट — हौसला ब्रिक्स</h1>
+          <p class="tagline">विश्वसनीय गुणवत्ता, भरोसेमंद सप्लाई और 25+ वर्षों का अनुभव।</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="openModalBtn">अभी संपर्क करें</button>
+            <a class="btn btn-ghost" href="#map">दिशा/लोकेशन</a>
+          </div>
+        </div>
+        <div class="surface">
+          <h3>हमारी पहचान</h3>
+          <p>प्राकृतिक मिट्टी से बनी मजबूत ईंटें, हर निर्माण को बनाएं टिकाऊ और सुंदर।</p>
+          <p>स्थानीय मांग के अनुसार समय पर सप्लाई — यही है हमारी खासियत।</p>
+        </div>
+      </section>
+
+      <section class="surface">
+        <h2>गुणवत्ता और अनुभव</h2>
+        <p>हमारा 25+ वर्षों का अनुभव और समर्पित टीम हर बैच को बेहतरीन बनाता है।</p>
+        <p>हम ऐसी ईंटें बनाते हैं जो मौसम, दबाव और समय की कसौटी पर खरी उतरती हैं।</p>
+        <h3>ईंट कैसे चुनें</h3>
+        <div class="grid grid-3">
+          <div class="card">
+            <h4>रंग</h4>
+            <p>एकसमान और प्राकृतिक लाल-भूरा रंग मजबूती का संकेत होता है।</p>
+          </div>
+          <div class="card">
+            <h4>जल अवशोषण</h4>
+            <p>कम जल अवशोषण वाली ईंटें अधिक टिकाऊ और मजबूत होती हैं।</p>
+          </div>
+          <div class="card">
+            <h4>ध्वनि</h4>
+            <p>दो ईंटें टकराने पर साफ “ठक” की ध्वनि गुणवत्ता बताती है।</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="surface gallery">
+        <h2>गैलरी</h2>
+        <div class="grid grid-3">
+          <figure>
+            <img src="https://via.placeholder.com/400x280?text=Brick+1" alt="ईंट निर्माण प्रक्रिया" loading="lazy">
+            <figcaption>सावधानी से तैयार की गई ईंटें</figcaption>
+          </figure>
+          <figure>
+            <img src="https://via.placeholder.com/400x280?text=Brick+2" alt="भट्ठा में पकती ईंटें" loading="lazy">
+            <figcaption>भट्ठा में समान तापमान पर पकाई गई</figcaption>
+          </figure>
+          <figure>
+            <img src="https://via.placeholder.com/400x280?text=Brick+3" alt="सजावट के लिए ईंटें" loading="lazy">
+            <figcaption>डेकोरेटिव और मजबूत फिनिश</figcaption>
+          </figure>
+          <figure>
+            <img src="https://via.placeholder.com/400x280?text=Brick+4" alt="भंडारण में रखी ईंटें" loading="lazy">
+            <figcaption>सुरक्षित भंडारण और डिलीवरी</figcaption>
+          </figure>
+          <figure>
+            <img src="https://via.placeholder.com/400x280?text=Brick+5" alt="निर्माण स्थल पर ईंटें" loading="lazy">
+            <figcaption>निर्माण स्थल तक समय पर सप्लाई</figcaption>
+          </figure>
+          <figure>
+            <img src="https://via.placeholder.com/400x280?text=Brick+6" alt="कच्ची मिट्टी और ईंटें" loading="lazy">
+            <figcaption>उत्तम मिट्टी से उच्च गुणवत्ता</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- <section id="cities" class="surface">
+        <h2>हमारे शहर</h2>
+        <div class="grid grid-4">
+          <div class="card">
+            <h3>जौनपुर</h3>
+            <span class="city-badge">सेवा क्षेत्र</span>
+          </div>
+          <div class="card">
+            <h3>वाराणसी</h3>
+            <span class="city-badge">तेज़ सप्लाई</span>
+          </div>
+          <div class="card">
+            <h3>प्रतापगढ़</h3>
+            <span class="city-badge">नियमित ऑर्डर</span>
+          </div>
+          <div class="card">
+            <h3>शाहगंज</h3>
+            <span class="city-badge">स्थानीय डिलीवरी</span>
+          </div>
+        </div>
+      </section> -->
+
+      <section class="surface">
+        <h2>ग्राहक अनुभव</h2>
+        <div class="grid grid-3">
+          <div class="card testimonial">
+            <img src="https://via.placeholder.com/88?text=A" alt="ग्राहक अवतार" loading="lazy">
+            <div>
+              <p>“ईंट की गुणवत्ता शानदार है, समय पर सप्लाई मिली।”</p>
+              <strong>अमित यादव</strong>
+            </div>
+          </div>
+          <div class="card testimonial">
+            <img src="https://via.placeholder.com/88?text=S" alt="ग्राहक अवतार" loading="lazy">
+            <div>
+              <p>“भरोसेमंद टीम और उचित दाम, हमारे प्रोजेक्ट में मदद मिली।”</p>
+              <strong>स्नेहा सिंह</strong>
+            </div>
+          </div>
+          <div class="card testimonial">
+            <img src="https://via.placeholder.com/88?text=R" alt="ग्राहक अवतार" loading="lazy">
+            <div>
+              <p>“क्वालिटी हमेशा एक जैसी रहती है, यही सबसे अच्छा लगा।”</p>
+              <strong>रवि मिश्रा</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="map" class="surface">
+        <h2>लोकेशन और पता</h2>
+        <div class="map-grid">
+          <!-- गूगल मैप एम्बेड बदलने के लिए नीचे src URL अपडेट करें -->
+          <iframe class="map-frame" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3603.123456789!2d82.1234567!3d25.1234567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDA3JzI0LjQiTiA4MsKwMDcnMjQuNCJF!5e0!3m2!1shi!2sin!4v0000000000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="हौसला ब्रिक्स मैप"></iframe>
+
+          <div class="card address-card" id="contact">
+            <h3>पता</h3>
+            <p>कमलपुर, बदलपुर, जौनपुर, उत्तर प्रदेश, भारत</p>
+            <p>फोन: 7084991111</p>
+            <p>ईमेल: संपर्क@हौसला-ब्रिक्स.in</p>
+            <a href="#map">दिशा देखें</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-brand">
+        <!-- लोगो बदलने के लिए यहां नई इमेज फाइल का पाथ दें -->
+        <img src="images/logo.png" alt="हौसला ब्रिक्स का लोगो">
+        <div>
+          <strong>हौसला ब्रिक्स</strong>
+          <p>कमलपुर, बदलपुर, जौनपुर, उत्तर प्रदेश, भारत</p>
+          <p>फोन: 7084991111 | ईमेल: संपर्क@हौसला-ब्रिक्स.in</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- संपर्क मोडल -->
+  <div class="modal-backdrop" id="contactModal" aria-hidden="true" role="dialog" aria-label="संपर्क फॉर्म">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>संपर्क करें</h3>
+        <button class="modal-close" id="closeModalBtn" aria-label="मोडल बंद करें">×</button>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div>
+          <label for="name">नाम</label>
+          <input id="name" name="name" type="text" placeholder="अपना नाम लिखें" required>
+        </div>
+        <div>
+          <label for="phone">मोबाइल नंबर</label>
+          <input id="phone" name="phone" type="tel" placeholder="10 अंकों का मोबाइल नंबर" required>
+        </div>
+        <div>
+          <label for="message">संदेश (यदि कोई)</label>
+          <textarea id="message" name="message" rows="3" placeholder="अपना संदेश लिखें"></textarea>
+        </div>
+        <div class="error-text" id="formError" aria-live="polite"></div>
+        <button type="submit" class="btn btn-primary">व्हाट्सएप पर भेजें</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
